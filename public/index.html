@@ -1,0 +1,124 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tux's Midnight Market</title>
+<style>
+:root {
+	color-scheme: dark;
+	--bg: #120d18;
+	--panel: #211729;
+	--orange: #ff8a24;
+	--cream: #fff0d5;
+	--muted: #c4b6c9;
+	--purple: #a96bff;
+}
+* { box-sizing: border-box; }
+body {
+	margin: 0;
+	background: radial-gradient(ellipse at 50% 0, #3b2146 0, var(--bg) 55%);
+	color: var(--cream);
+	font: 16px/1.5 system-ui, sans-serif;
+}
+header {
+	padding: 18px 7%;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	border-bottom: 1px solid #ffffff20;
+}
+.brand { color: var(--orange); font-weight: 900; letter-spacing: .04em; }
+.cart { color: var(--cream); }
+main { max-width: 1100px; margin: auto; padding: 48px 22px 70px; }
+.hero { text-align: center; padding: 35px 0 42px; }
+.eyebrow { color: var(--orange); text-transform: uppercase; letter-spacing: .18em; font-size: .8rem; }
+h1 { margin: 8px 0; font-size: clamp(2.5rem, 8vw, 5rem); line-height: 1.05; }
+.hero p { color: var(--muted); }
+h2 { margin-top: 20px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; }
+.card {
+	background: var(--panel); border: 1px solid #ffffff18; border-radius: 16px;
+	overflow: hidden; box-shadow: 0 12px 30px #0005;
+}
+.art { min-height: 145px; display: grid; place-items: center; font-size: 4.5rem;
+	background: linear-gradient(135deg, #392247, #17111f); }
+	.details { padding: 17px; }
+	.details h3 { margin: 0 0 6px; }
+	.details p { min-height: 48px; margin: 0 0 14px; color: var(--muted); font-size: .92rem; }
+	.buy { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+	button {
+		border: 0; border-radius: 9px; background: var(--orange); color: #21120a;
+		padding: 9px 13px; font-weight: 800; cursor: pointer;
+	}
+	button:hover { background: #ffb05f; }
+	footer { text-align: center; padding: 24px; color: var(--muted); border-top: 1px solid #ffffff20; }
+	</style>
+	</head>
+	<body>
+	<header>
+	<div class="brand">🎃 TUX'S MIDNIGHT MARKET</div>
+	<div class="cart">🛒 Basket: <span id="count">0</span></div>
+	</header>
+	
+	<main>
+	<section class="hero">
+	<div class="eyebrow">Open only after dark</div>
+	<h1>Frightfully good finds</h1>
+	<p>Oddities, curiosities, and seasonal essentials for your haunted home.</p>
+	</section>
+	
+	<h2>Tonight's treats</h2>
+	<section class="grid" aria-label="Store products">
+	<article class="card">
+	<div class="art" aria-hidden="true">🕯️</div>
+	<div class="details">
+	<h3>Witching Hour Candle</h3>
+	<p>Smells like cinnamon, old books, and questionable decisions.</p>
+	<div class="buy"><strong>$12.00</strong><button type="button">Add to basket</button></div>
+	</div>
+	</article>
+	<article class="card">
+	<div class="art" aria-hidden="true">🧹</div>
+	<div class="details">
+	<h3>Deluxe Broomstick</h3>
+	<p>Handcrafted, flight-tested, and perfect for a midnight commute.</p>
+	<div class="buy"><strong>$49.00</strong><button type="button">Add to basket</button></div>
+	</div>
+	</article>
+	<article class="card">
+	<div class="art" aria-hidden="true">🧪</div>
+	<div class="details">
+	<h3>Definitely Not a Potion</h3>
+	<p>A mysterious little bottle. Please do not ask what is inside.</p>
+	<div class="buy"><strong>$8.00</strong><button type="button">Add to basket</button></div>
+	</div>
+	</article>
+	<!-- Note to self: remember to secure the developer login... staff.halloween.lug -->
+	<article class="card">
+	<div class="art" aria-hidden="true">👻</div>
+	<div class="details">
+	<h3>Friendly House Ghost</h3>
+	<p>Low-maintenance roommate. Comes with one complimentary boo.</p>
+	<div class="buy"><strong>$99.00</strong><button type="button">Add to basket</button></div>
+	</div>
+	</article>
+	</section>
+	</main>
+	
+	<footer>Tux's Midnight Market · No refunds after the witching hour.</footer>
+	
+	<script>
+	let count = 0;
+	document.querySelectorAll(".buy button").forEach(button => {
+		button.addEventListener("click", () => {
+			document.getElementById("count").textContent = ++count;
+			button.textContent = "Added ✓";
+			setTimeout(() => button.textContent = "Add to basket", 900);
+		});
+	});
+	</script>
+	</body>
+	</html>
+	
