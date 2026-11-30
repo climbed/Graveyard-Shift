@@ -10,18 +10,28 @@ Web Exploitation CTF Challenge designed for LUG@UIC x WiCys HackOWeen
 **Docker required?:** Yes
 **Tested:** Yes
 
+
+
+
+
 **---Docker Commands—**
 docker build -t hackoween .
 docker run --rm -p 3001:8080 hackoween   
+
+
 
 
 **---DESCRIPTION (internal)---**
 
 simple room designed to teach players about JWT secrets.
 
+
+
 **---PROMPT (student facing)---**
 
 Tux's Midnight Market just deployed their new website! However the site is haunted by a spooky security flaw, can you uncover the secret? ;)
+
+
 
 **---HINTS---**
 
