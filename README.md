@@ -36,10 +36,15 @@ Tux's Midnight Market just deployed their new website! However the site is haunt
 **---HINTS---**
 
 1.) How does the website know if we are staff?
+
 2.) My friend json said he knows a secret...
+
 3.) Why can't we just change "role" to "admin"?
+
 4.) What is HS256? Could this potentially be insecure?
+
 5.) Where does the authorization take place?
+
 6.) Bears are scary…
 
 
